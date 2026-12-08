@@ -1,0 +1,228 @@
+/* ==========================================================================
+   Lipi Design Tokens — "Clean notebook" (Single Source of Truth)
+   ========================================================================== */
+
+:root {
+  /* Core palette — Light */
+  --paper: #FBF8F4;
+  --surface: #FFFFFF;
+  --surface-2: #F3EEE7;
+  --line: #E6DFD5;
+  --ink: #1E1B18;
+  --ink-2: #625A52;
+  --primary: #9C3F24;
+  --on-primary: #FFFFFF;
+  --signed: #2F6B3F;
+  --draft: #8A5A00;
+  --confirm: #2C5C8A;
+  --alert: #A61B1B;
+  --evidence: #FFF1C2;
+
+  /* Soft semantic tints (derived via color-mix so no extra hex literals) */
+  --primary-tint: color-mix(in srgb, var(--primary) 10%, var(--surface));
+  --signed-tint: color-mix(in srgb, var(--signed) 10%, var(--surface));
+  --draft-tint: color-mix(in srgb, var(--draft) 12%, var(--surface));
+  --confirm-tint: color-mix(in srgb, var(--confirm) 10%, var(--surface));
+  --alert-tint: color-mix(in srgb, var(--alert) 10%, var(--surface));
+
+  /* Typography */
+  --font-sans: "Source Sans 3", "Noto Sans Kannada", "Noto Sans Devanagari", "Noto Sans Tamil", "Noto Sans Telugu", system-ui, -apple-system, sans-serif;
+  --font-serif: "Source Serif 4", "Noto Serif Kannada", "Noto Serif Devanagari", "Noto Serif Tamil", "Noto Serif Telugu", Georgia, serif;
+  --font-mono: "Source Code Pro", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Type scale */
+  --text-display: clamp(40px, 5vw, 56px);
+  --leading-display: 1.07;
+  --text-h1: 28px;
+  --leading-h1: 34px;
+  --text-h2: 21px;
+  --leading-h2: 28px;
+  --text-h3: 17px;
+  --leading-h3: 24px;
+  --text-body: 15px;
+  --leading-body: 24px;
+  --text-doc: 16px;
+  --leading-doc: 26px;
+  --text-transcript: 16px;
+  --leading-transcript: 26px;
+  --text-indic: 17px;
+  --leading-indic: 30px;
+  --text-body-sm: 13px;
+  --leading-body-sm: 20px;
+  --text-label: 12px;
+  --leading-label: 16px;
+  --text-timer: 32px;
+  --leading-timer: 36px;
+  --text-mono: 13px;
+  --leading-mono: 20px;
+
+  /* Spacing tokens (4px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-14: 56px;
+  --space-20: 80px;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  /* Control heights */
+  --ctrl-sm: 32px;
+  --ctrl-md: 40px;
+  --ctrl-lg: 48px;
+  --ctrl-record: 72px;
+
+  /* Layered neutral shadows (beautiful-shadows) */
+  --shadow-1: 0px 2px 3px -1px rgba(30, 27, 24, 0.08), 0px 1px 0px 0px rgba(30, 27, 24, 0.03), 0px 0px 0px 1px rgba(30, 27, 24, 0.06);
+  --shadow-2: 0px 0px 0px 1px rgba(30, 27, 24, 0.06), 0px 2px 4px -1px rgba(30, 27, 24, 0.06), 0px 8px 16px -4px rgba(30, 27, 24, 0.08), 0px 20px 32px -12px rgba(30, 27, 24, 0.1);
+  --shadow-lift: 0px 4px 10px -2px rgba(30, 27, 24, 0.1), 0px 12px 24px -6px rgba(30, 27, 24, 0.12), 0px 0px 0px 1px rgba(30, 27, 24, 0.07);
+
+  /* shadcn/Radix semantic mappings */
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: var(--surface);
+  --card-foreground: var(--ink);
+  --popover: var(--surface);
+  --popover-foreground: var(--ink);
+  --primary-foreground: var(--on-primary);
+  --secondary: var(--surface-2);
+  --secondary-foreground: var(--ink);
+  --muted: var(--surface-2);
+  --muted-foreground: var(--ink-2);
+  --accent: var(--surface-2);
+  --accent-foreground: var(--ink);
+  --destructive: var(--alert);
+  --destructive-foreground: var(--on-primary);
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--primary);
+  --radius: var(--radius-md);
+
+  /* Chart series order */
+  --chart-1: var(--primary);
+  --chart-2: var(--signed);
+  --chart-3: var(--confirm);
+  --chart-4: var(--ink-2);
+  --chart-5: var(--draft);
+
+  /* Sidebar */
+  --sidebar: var(--surface);
+  --sidebar-foreground: var(--ink);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--on-primary);
+  --sidebar-accent: var(--surface-2);
+  --sidebar-accent-foreground: var(--ink);
+  --sidebar-border: var(--line);
+  --sidebar-ring: var(--primary);
+}
+
+.dark {
+  --paper: #121010;
+  --surface: #1A1716;
+  --surface-2: #231F1D;
+  --line: #332D2A;
+  --ink: #EFEBE6;
+  --ink-2: #ADA49B;
+  --primary: #F0A083;
+  --on-primary: #2A0E05;
+  --signed: #7BCB8E;
+  --draft: #E8B25A;
+  --confirm: #8DB8E6;
+  --alert: #FF8A80;
+  --evidence: #3A3115;
+
+  --primary-tint: color-mix(in srgb, var(--primary) 14%, var(--surface));
+  --signed-tint: color-mix(in srgb, var(--signed) 14%, var(--surface));
+  --draft-tint: color-mix(in srgb, var(--draft) 14%, var(--surface));
+  --confirm-tint: color-mix(in srgb, var(--confirm) 14%, var(--surface));
+  --alert-tint: color-mix(in srgb, var(--alert) 14%, var(--surface));
+
+  --shadow-1: 0px 2px 4px -1px rgba(0, 0, 0, 0.35), 0px 0px 0px 1px rgba(239, 235, 230, 0.08);
+  --shadow-2: 0px 0px 0px 1px rgba(239, 235, 230, 0.08), 0px 8px 24px -4px rgba(0, 0, 0, 0.5);
+  --shadow-lift: 0px 12px 28px -6px rgba(0, 0, 0, 0.55), 0px 0px 0px 1px rgba(239, 235, 230, 0.12);
+}
+
+/* Signature margin-rule motif on every clinical document */
+.lipi-doc-page {
+  position: relative;
+  background-color: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: var(--text-doc);
+  line-height: var(--leading-doc);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: var(--space-6) var(--space-6) var(--space-6) 44px;
+  max-width: 72ch;
+}
+
+.lipi-doc-page::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 24px;
+  width: 2px;
+  background-color: var(--primary);
+}
+
+.lipi-draft-watermark {
+  position: relative;
+}
+
+.lipi-draft-watermark::after {
+  content: "DRAFT — NOT VALID";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-24deg);
+  font-family: var(--font-sans);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--draft);
+  opacity: 0.14;
+  pointer-events: none;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+/* Indic text generous line-height so conjuncts never clip */
+.lipi-indic {
+  font-size: var(--text-indic);
+  line-height: var(--leading-indic);
+}
+
+/* Print stylesheet — reads the exact same tokens */
+@media print {
+  @page {
+    margin: 12mm;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #1E1B18 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .lipi-doc-page {
+    border: none !important;
+    box-shadow: none !important;
+    max-width: none !important;
+    padding: 0 0 0 28px !important;
+  }
+  .lipi-doc-page::before {
+    left: 10px;
+  }
+  .lipi-rx-row {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "step": "Login via demo chip (Smile Studio Dental Owner)",
+    "status": "pass",
+    "detail": "Navigated to /app"
+  },
+  {
+    "step": "Check in patient -> Open Recorder",
+    "status": "pass",
+    "detail": "http://127.0.0.1:3000/app/consults/eb2cc687-b180-44fe-beaf-a178ce41a117/record"
+  },
+  {
+    "step": "Run simulated Kannada-English consult",
+    "status": "pass",
+    "detail": "3 multilingual turns persisted"
+  },
+  {
+    "step": "Structure transcript into SOAP note & prescription",
+    "status": "pass",
+    "detail": "http://127.0.0.1:3000/app/consults/eb2cc687-b180-44fe-beaf-a178ce41a117"
+  },
+  {
+    "step": "Inspect structured Prescription tab",
+    "status": "pass",
+    "detail": "Prescription rendered"
+  },
+  {
+    "step": "Draft blocks patient phone link sharing",
+    "status": "pass",
+    "detail": "Share button properly disabled on draft"
+  },
+  {
+    "step": "Generate signed patient copy link",
+    "status": "pass",
+    "detail": "http://127.0.0.1:3000/p/a569d51f1d532a271f38621a4672edfef7b1e101e229a4a4 (last4: 0101)"
+  },
+  {
+    "step": "Patient copy phone-last-4 verification (mobile)",
+    "status": "pass",
+    "detail": "Signed copy rendered cleanly"
+  },
+  {
+    "step": "Light / Dark theme toggle",
+    "status": "pass",
+    "detail": "Toggled dark & back to light cleanly"
+  }
+]

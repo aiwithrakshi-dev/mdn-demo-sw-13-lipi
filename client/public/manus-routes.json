@@ -1,0 +1,32 @@
+{
+  "routes": [
+    { "path": "/", "title": "Lipi — Local-Language Clinical Scribe" },
+    { "path": "/login", "title": "Sign in — Lipi" },
+    { "path": "/signup", "title": "Create clinic account — Lipi" },
+    { "path": "/forgot-password", "title": "Reset password — Lipi" },
+    { "path": "/reset-password/:token", "title": "Set new password — Lipi" },
+    { "path": "/invite/:token", "title": "Accept clinic invite — Lipi" },
+    { "path": "/p/:token", "title": "Patient copy — Lipi" },
+    { "path": "/consent/:token", "title": "Recording consent — Lipi" },
+    { "path": "/privacy", "title": "Privacy notice — Lipi" },
+    { "path": "/terms", "title": "Terms of use — Lipi" },
+    { "path": "/app", "title": "Today's queue — Lipi" },
+    { "path": "/app/onboarding", "title": "Clinic setup — Lipi" },
+    { "path": "/app/patients", "title": "Patients — Lipi" },
+    { "path": "/app/patients/:id", "title": "Patient record — Lipi" },
+    { "path": "/app/consults/:id/record", "title": "Recorder — Lipi" },
+    { "path": "/app/consults/:id", "title": "Consult workspace — Lipi" },
+    { "path": "/app/follow-ups", "title": "Follow-ups — Lipi" },
+    { "path": "/app/templates", "title": "Templates — Lipi" },
+    { "path": "/app/vocabulary", "title": "Vocabulary — Lipi" },
+    { "path": "/app/formulary", "title": "Formulary — Lipi" },
+    { "path": "/app/analytics", "title": "Analytics — Lipi" },
+    { "path": "/app/activity", "title": "Activity — Lipi" },
+    { "path": "/app/settings", "title": "Settings — Lipi" },
+    { "path": "/app/design-system", "title": "Design system — Lipi" },
+    { "path": "/admin", "title": "Platform admin — Lipi" },
+    { "path": "/admin/organizations", "title": "Organizations — Lipi Admin" },
+    { "path": "/admin/users", "title": "Users — Lipi Admin" },
+    { "path": "/admin/system", "title": "System health — Lipi Admin" }
+  ]
+}

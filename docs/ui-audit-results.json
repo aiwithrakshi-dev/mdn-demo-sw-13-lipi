@@ -1,0 +1,182 @@
+[
+  {
+    "route": "/",
+    "viewport": "desktop-1440",
+    "status": "pass",
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failedRequests": 0,
+    "overflowX": 0,
+    "screenshot": "docs/screenshots/landing-desktop.png"
+  },
+  {
+    "route": "/",
+    "viewport": "mobile-390",
+    "status": "pass",
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failedRequests": 0,
+    "overflowX": 0,
+    "screenshot": "docs/screenshots/landing-mobile.png"
+  },
+  {
+    "route": "/login",
+    "viewport": "desktop-1440",
+    "status": "pass",
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failedRequests": 0,
+    "overflowX": 0,
+    "screenshot": "docs/screenshots/login-desktop.png"
+  },
+  {
+    "route": "/signup",
+    "viewport": "desktop-1440",
+    "status": "pass",
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failedRequests": 0,
+    "overflowX": 0,
+    "screenshot": "docs/screenshots/signup-desktop.png"
+  },
+  {
+    "route": "/privacy",
+    "viewport": "desktop-1440",
+    "status": "pass",
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failedRequests": 0,
+    "overflowX": 0,
+    "screenshot": "docs/screenshots/privacy-desktop.png"
+  },
+  {
+    "route": "/app",
+    "viewport": "desktop-1440",
+    "status": "pass",
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failedRequests": 0,
+    "overflowX": 0,
+    "screenshot": "docs/screenshots/today-queue-desktop.png"
+  },
+  {
+    "route": "/app",
+    "viewport": "mobile-390",
+    "status": "pass",
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failedRequests": 0,
+    "overflowX": 0,
+    "screenshot": "docs/screenshots/today-queue-mobile.png"
+  },
+  {
+    "route": "/app/patients",
+    "viewport": "desktop-1440",
+    "status": "pass",
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failedRequests": 0,
+    "overflowX": 0,
+    "screenshot": "docs/screenshots/patients-desktop.png"
+  },
+  {
+    "route": "/app/follow-ups",
+    "viewport": "desktop-1440",
+    "status": "pass",
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failedRequests": 0,
+    "overflowX": 0,
+    "screenshot": "docs/screenshots/followups-desktop.png"
+  },
+  {
+    "route": "/app/analytics",
+    "viewport": "desktop-1440",
+    "status": "pass",
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failedRequests": 0,
+    "overflowX": 0,
+    "screenshot": "docs/screenshots/analytics-desktop.png"
+  },
+  {
+    "route": "/app/templates",
+    "viewport": "desktop-1440",
+    "status": "pass",
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failedRequests": 0,
+    "overflowX": 0,
+    "screenshot": "docs/screenshots/templates-desktop.png"
+  },
+  {
+    "route": "/app/vocabulary",
+    "viewport": "desktop-1440",
+    "status": "pass",
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failedRequests": 0,
+    "overflowX": 0,
+    "screenshot": "docs/screenshots/vocabulary-desktop.png"
+  },
+  {
+    "route": "/app/formulary",
+    "viewport": "desktop-1440",
+    "status": "pass",
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failedRequests": 0,
+    "overflowX": 0,
+    "screenshot": "docs/screenshots/formulary-desktop.png"
+  },
+  {
+    "route": "/app/activity",
+    "viewport": "desktop-1440",
+    "status": "pass",
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failedRequests": 0,
+    "overflowX": 0,
+    "screenshot": "docs/screenshots/activity-desktop.png"
+  },
+  {
+    "route": "/app/settings",
+    "viewport": "desktop-1440",
+    "status": "pass",
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failedRequests": 0,
+    "overflowX": 0,
+    "screenshot": "docs/screenshots/settings-desktop.png"
+  },
+  {
+    "route": "/app/design-system",
+    "viewport": "desktop-1440",
+    "status": "pass",
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failedRequests": 0,
+    "overflowX": 0,
+    "screenshot": "docs/screenshots/design-system-desktop.png"
+  },
+  {
+    "route": "/app/consults/con-dental-wait-3",
+    "viewport": "desktop-1440",
+    "status": "pass",
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failedRequests": 0,
+    "overflowX": 0,
+    "screenshot": "docs/screenshots/consult-workspace-desktop.png"
+  },
+  {
+    "route": "/admin",
+    "viewport": "desktop-1440",
+    "status": "pass",
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failedRequests": 0,
+    "overflowX": 0,
+    "screenshot": "docs/screenshots/admin-console-desktop.png"
+  }
+]
